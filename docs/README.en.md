@@ -165,7 +165,7 @@ docker-compose down
 **Requirements:**
 - Python 3.12+
 - Node.js 20+
-- pnpm
+- npm
 - uv (Python package manager)
 - FFmpeg
 
@@ -188,13 +188,13 @@ uv run uvicorn app.api:app --reload --host 0.0.0.0 --port 9020
 cd snapLoad-UI
 
 # Install dependencies
-pnpm install
+npm install
 
 # Copy .env
 cp .env.local.example .env.local
 
 # Run
-pnpm dev
+npm run dev
 ```
 
 ---
